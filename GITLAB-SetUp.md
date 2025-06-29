@@ -16,3 +16,9 @@ git clone https://gitlab.com/rishabhsi-group/rishabhsi-project.git
 <img width="469" alt="image" src="https://github.com/user-attachments/assets/193abb3e-f1a7-49b5-b9ca-d7a18483762a" />
 
 <img width="495" alt="image" src="https://github.com/user-attachments/assets/465c8421-fd68-4095-bbe0-89a0c334c122" />
+
+# Update the files and push to main
+
+<img width="278" alt="image" src="https://github.com/user-attachments/assets/6dd06b3d-f23e-4c26-83bf-30dda2c44127" />
+
+# 
