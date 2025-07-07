@@ -26,3 +26,6 @@ git clone https://gitlab.com/rishabhsi-group/rishabhsi-project.git
 GOTO -> PROJECTS --> SETTINGS --> CI/CD --> VARIABLES
 
 <img width="958" alt="image" src="https://github.com/user-attachments/assets/ab6d8b07-b7d6-4759-bd47-e2645bdb9d40" />
+
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/49c646b7-055d-47dd-a510-d417ef4e2ad8" />
+
