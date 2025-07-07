@@ -21,4 +21,8 @@ git clone https://gitlab.com/rishabhsi-group/rishabhsi-project.git
 
 <img width="278" alt="image" src="https://github.com/user-attachments/assets/6dd06b3d-f23e-4c26-83bf-30dda2c44127" />
 
-# 
+#  Update variables
+
+GOTO -> PROJECTS --> SETTINGS --> CI/CD --> VARIABLES
+
+<img width="958" alt="image" src="https://github.com/user-attachments/assets/ab6d8b07-b7d6-4759-bd47-e2645bdb9d40" />
