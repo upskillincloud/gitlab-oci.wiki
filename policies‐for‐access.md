@@ -1,3 +1,4 @@
+```
 Allow group OracleIdentityCloudService/OCI-TRAINING-24-GRP01 to manage virtual-network-family in compartment CMP-TRAINING-24
 Allow group OracleIdentityCloudService/OCI-TRAINING-24-GRP01 to manage instance-family in compartment CMP-TRAINING-24
 Allow group OracleIdentityCloudService/WU-COMPARTMENT-ACCESS to manage instance-family in compartment OCI-CMP-TRAINING
@@ -31,3 +32,4 @@ Allow group OracleIdentityCloudService/OCI-TRAINING-24-GRP01 to use private-ips 
 Allow group OracleIdentityCloudService/OCI-TRAINING-24-GRP01 to manage public-ips  in compartment CMP-TRAINING-24
 Allow group OracleIdentityCloudService/OCI-TRAINING-24-GRP01 to manage cluster-family in compartment CMP-TRAINING-24
 Allow group OracleIdentityCloudService/OCI-TRAINING-24-GRP01 to manage function-family in compartment CMP-TRAINING-24
+```
