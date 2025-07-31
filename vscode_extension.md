@@ -3,3 +3,4 @@
 * hashicorp terraform
 * gitlens - git supercharged
 * git history
+* Rainbow CSV
